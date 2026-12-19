@@ -1,0 +1,6 @@
+{
+  "version": "1.0.3",
+  "versionCode": 4,
+  "apk_url": "https://raw.githubusercontent.com/abdotaha32455/zte-router-app-updates/main/zte-router-app-arm64.apk",
+  "notes": "v1.0.3: forced in-app update + release signing"
+}
