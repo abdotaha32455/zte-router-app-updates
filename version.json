@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "versionCode": 8,
+  "version": "1.0.8",
+  "versionCode": 9,
   "apk_url": "https://raw.githubusercontent.com/abdotaha32455/zte-router-app-updates/main/zte-router-app-arm64.apk",
-  "notes": "v1.0.7: session fix (cookie jar + sessionkey variants + CSRF on every request), full write support (DAL POST/PUT/DELETE + edit/add/delete screens for every router object), reboot, quick actions, main-screen request log"
+  "notes": "v1.0.8: auto re-login when the session expires (one retry, original error kept), and retry a rejected write with only the changed fields (Index on the retry), showing both router replies"
 }
