@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "versionCode": 4,
+  "version": "1.0.4",
+  "versionCode": 5,
   "apk_url": "https://raw.githubusercontent.com/abdotaha32455/zte-router-app-updates/main/zte-router-app-arm64.apk",
-  "notes": "v1.0.3: forced in-app update + release signing"
+  "notes": "v1.0.4: http-only when https off, auto-fallback to http on TLS failure, detect SPA router UI (200 != data), fetch-router-UI-files screen"
 }
